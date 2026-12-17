@@ -1,0 +1,37 @@
+# Smithery configuration for MCP for Reddit ads
+# Schema: https://smithery.ai/docs/build/project-config
+# Remote HTTP MCP — server hosted at https://api.mcp.ai/p_reddit_ads
+
+name: mcp-for-reddit-ads
+displayName: "MCP for Reddit ads"
+description: >
+  Gerencie as suas contas de anúncio do Reddit pelo Claude, ChatGPT, Cursor ou pelo seu agente pela Ads API oficial do Reddit, entrando com o login do próprio Reddit (sem senha na mcp.ai). O agente lê campanhas, grupos e anúncios (com motivo de recusa), traz impressões, alcance, cliques, gasto, CTR, CPC e CPM de qualquer período, pausa ou ativa e muda orçamento. Toda mudança mostra uma prévia e só roda depois da sua confirmação. Um login libera todas as contas de anúncio do seu business. Hospedado: uma URL, nada para instalar.
+
+version: 0.1.0
+license: MIT
+homepage: https://github.com/mcp-dir/mcp-for-reddit-ads
+repository: https://github.com/mcp-dir/mcp-for-reddit-ads
+
+tags:
+  - reddit-ads
+  - reddit-ads-api
+  - advertising
+  - ads-reporting
+  - paid-media
+  - marketing
+  - agency
+  - brazil
+
+# Remote HTTP MCP — sem startCommand local (servidor já hospedado)
+startCommand:
+  type: http
+  url: https://api.mcp.ai/p_reddit_ads
+
+auth:
+  type: oauth2
+  resourceMetadataUrl: https://api.mcp.ai/p_reddit_ads/.well-known/oauth-protected-resource
+  fallback:
+    type: agent-auth
+    description: >
+      Para clientes sem OAuth 2.1. O agente expõe uma tool authenticate(token).
+      Usuário gera o JWT em https://app.mcp.ai/agent-auth e cola no chat.

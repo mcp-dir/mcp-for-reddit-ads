@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/mcp-for-reddit-ads",
+  "title": "MCP for Reddit ads (Reddit Ads API)",
+  "description": "Reddit ad accounts in AI agents: reports, campaigns, pause/activate and budgets with confirmation.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/mcp-for-reddit-ads",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_reddit_ads"
+    }
+  ]
+}
